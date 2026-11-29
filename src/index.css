@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+/* Custom font for Chinese characters */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --color-primary: #1e40af;
+  --color-accent: #dc2626;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #f8fafc;
+  color: #1e293b;
+  margin: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.hanzi {
+  font-family: 'Noto Sans SC', sans-serif;
+}
